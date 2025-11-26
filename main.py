@@ -12,10 +12,10 @@ import time
 
 COMMAND_PREFIX = "." 
 DEFAULT_ACTIVITY = discord.Streaming(
-    name="kalium",
-    url="https://twitch.tv/bydars_"
+    name="saintexo",
+    url="https://discord.gg/HQFmHcARyjx
 )
-RPC_CLIENT_ID = "1382363647702995074"
+RPC_CLIENT_ID = ""
 
 init(autoreset=True)
 
@@ -28,14 +28,14 @@ class KaliumRPC:
         self.running = True
 
         self.details = "Fuck"
-        self.state = "streaming kalium"
+        self.state = "6ix domina"
         self.large_image = "large"
-        self.large_text = "Kalium Selfbot"
+        self.large_text = "self online.."
         self.small_image = "d"
-        self.small_text = "Kalium Selfbot"
-        self.party_id = "kalium-party-001"
+        self.small_text = "6ix domina"
+        self.party_id = "saintexo-party-001"
         self.party_size = [1, 5]
-        self.join_secret = "kalium-join-key"
+        self.join_secret = "saintexo-join-key"
         self.start_time = time.time()
 
     def start(self):
@@ -89,7 +89,7 @@ async def on_ready():
 async def help(ctx):
     await ctx.message.delete()
     msg = (
-        "**🧠 Kalium Commands:**\n\n"
+        "**🧠 saintexo Commands:**\n\n"
         "🎮 `.activity [type] [text]` – Set a custom activity. Types: playing, streaming, listening, watching\n"
         "📝 `.embed` – Create a styled embed using prompts\n"
         "📨 `.dm [guild_id] [amount] [message]` – Sends a DM to members max 50 (non-admins, open DMs only)\n"
